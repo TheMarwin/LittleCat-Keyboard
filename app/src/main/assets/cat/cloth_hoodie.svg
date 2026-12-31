@@ -1,0 +1,5 @@
+<rect x="130" y="176" width="160" height="180" fill="{s0}"/>
+        <path d="M168 168 Q210 214 252 168 L262 160 L158 160 Z" fill="{s25}" stroke="{s30}" stroke-width="2.4"/>
+        <path d="M198 196 L196 236 M222 196 L224 236" stroke="#fffdf6" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="196" cy="239" r="3" fill="#fffdf6"/><circle cx="224" cy="239" r="3" fill="#fffdf6"/>
+        <path d="M210 214 L210 356" stroke="{s30}" stroke-opacity=".5" stroke-width="2.2"/>

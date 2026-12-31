@@ -1,0 +1,7 @@
+<g id="headShape">
+      <ellipse cx="210" cy="112" rx="64" ry="52" class="fur outline"/>
+      <g clip-path="url(#headClip)" id="headPatches">
+        <ellipse cx="166" cy="88" rx="32" ry="30" id="patchH1"/>
+        <ellipse cx="262" cy="96" rx="26" ry="28" id="patchH2"/>
+      </g>
+    </g>

@@ -1,0 +1,4 @@
+<path d="M166 74 C164 26 256 26 254 74 Z" fill="{s0}" stroke="{s30}" stroke-width="2"/>
+        <path d="M184 40 L186 72 M202 34 L203 72 M220 34 L219 72 M238 40 L236 72" stroke="{s30}" stroke-opacity=".45" stroke-width="2"/>
+        <rect x="160" y="66" width="100" height="16" rx="8" fill="{s12}" stroke="{s30}" stroke-width="2"/>
+        <circle cx="210" cy="27" r="10" fill="#fff6d6" stroke="{s30}" stroke-width="1.6"/>

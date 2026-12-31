@@ -1,0 +1,27 @@
+<g id="lieG" data-hit="body">
+    <clipPath id="lieClip"><path d="M96 336 C88 286 150 262 214 262 C290 262 338 290 336 334 C336 354 318 354 214 354 C112 354 100 354 96 336 Z"/></clipPath>
+    <path id="lieTailO" fill="none" stroke-linecap="round" stroke-width="22" class="outline-s"/>
+    <path id="lieTail" fill="none" stroke-linecap="round" stroke-width="19" class="pts-s" pathLength="100"/>
+    <path id="lieTailTip" fill="none" stroke-linecap="round" stroke-width="19" class="tip-s" pathLength="100" stroke-dasharray="0 87 13"/>
+    <g id="lieBody">
+      <path d="M96 336 C88 286 150 262 214 262 C290 262 338 290 336 334 C336 354 318 354 214 354 C112 354 100 354 96 336 Z" class="fur outline"/>
+      <g clip-path="url(#lieClip)" id="liePatches"><ellipse cx="262" cy="292" rx="40" ry="32" id="lieP1"/><ellipse cx="176" cy="334" rx="32" ry="22" id="lieP2"/></g>
+      <path d="M182 277 C238 263 306 280 324 326" fill="none" class="rim" stroke-width="1.6"/>
+    </g>
+    <g id="lieHead" data-hit="head">
+      <g id="lieHeadIn">
+        <path d="M92 298 C92 280 94 268 100 256 C112 262 124 271 132 282 Z" class="pts outline"/>
+        <path d="M128 281 C140 270 152 262 162 256 C168 268 170 286 168 300 Z" class="pts outline"/>
+        <path d="M99 290 C99 279 101 272 104 266 C111 270 118 275 123 282 Z" class="ear-in"/>
+        <path d="M136 282 C143 275 150 270 157 267 C160 275 161 285 160 293 Z" class="ear-in"/>
+        <ellipse cx="130" cy="316" rx="48" ry="38" class="fur outline"/>
+        <ellipse cx="130" cy="328" rx="25" ry="14" class="pts"/>
+        <path d="M-11 0 Q0 7 11 0" class="eye-s" transform="translate(112 313)"/>
+        <path d="M-11 0 Q0 7 11 0" class="eye-s" transform="translate(148 313)"/>
+        <path d="M125 322 Q130 320 135 322 Q133 328 130 329 Q127 328 125 322 Z" class="nose"/>
+        <g class="whisk" fill="none" stroke-width="1.4" stroke-linecap="round"><path d="M102 326 L82 321 M102 331 L80 334"/><path d="M158 326 L178 321 M158 331 L180 334"/></g>
+        <ellipse cx="108" cy="350" rx="22" ry="11" class="pts outline"/>
+        <ellipse cx="152" cy="352" rx="22" ry="11" class="pts outline"/>
+      </g>
+    </g>
+  </g>

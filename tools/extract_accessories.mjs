@@ -1,0 +1,12 @@
+import fs from 'fs'; import {execSync} from 'child_process';
+const [repo,out]=process.argv.slice(2)
+let s=fs.readFileSync(repo+'/src/renderer/accessories.ts','utf8')
+s=s.replace(/^import type.*$/m,'').replace(/^import \{ shade.*$/m,"const shade=(c:string,a:number)=>`{s${Math.round(-a*100)}}`").replace(/(\w)\??: (Hat|Glasses|Neck|Cloth)\b/g,'$1: string')
+fs.writeFileSync('/tmp/acc.ts',s)
+execSync('npx -y esbuild /tmp/acc.ts --format=esm --outfile=/tmp/acc_out.mjs',{stdio:'ignore'})
+const m=await import('/tmp/acc_out.mjs')
+const w=(n,v)=>fs.writeFileSync(`${out}/cat/${n}.svg`,v)
+for(const h of ['party','beanie','crown','santa','bow'])w('hat_'+h,m.hatSvg(h,'{s0}'))
+for(const g of ['round','sun','heart'])w('glasses_'+g,m.glassesSvg(g))
+for(const n of ['scarf','bowtie','collar'])w('neck_'+n,m.neckSvg(n,'{s0}'))
+for(const c of ['tee','stripes','hoodie'])w('cloth_'+c,m.clothSvg(c,'{s0}'))

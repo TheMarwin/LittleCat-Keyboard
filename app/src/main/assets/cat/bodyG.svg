@@ -1,0 +1,11 @@
+<g id="bodyG" data-hit="body">
+    <path d="M184 158 C160 200 138 268 141 322 Q142 347 170 347 L250 347 Q278 347 279 322 C282 268 260 200 236 158 Z" class="fur outline"/>
+    <g clip-path="url(#bodyClip)" id="bodyPatches">
+      <ellipse cx="165" cy="262" rx="46" ry="58" id="patchA"/>
+      <ellipse cx="262" cy="320" rx="40" ry="44" id="patchB"/>
+    </g>
+    <ellipse cx="210" cy="252" rx="22" ry="70" class="belly"/>
+    <g id="clothG" clip-path="url(#bodyClip)" style="display:none"></g>
+    <g id="neckG" style="display:none"></g>
+    <path d="M178 262 C174 292 173 318 176 340 M242 262 C246 292 247 318 244 340 M210 288 L210 342" fill="none" class="rim" stroke-width="1.6"/>
+  </g>

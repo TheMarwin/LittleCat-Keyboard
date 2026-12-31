@@ -1,0 +1,4 @@
+<path d="M158 156 Q210 190 262 156 L266 176 Q210 212 154 176 Z" fill="{s0}" stroke="{s30}" stroke-width="2"/>
+        <path d="M232 188 L256 246 L230 252 L214 198 Z" fill="{s12}" stroke="{s30}" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M222 214 L240 210 M226 228 L246 224" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+        <path d="M176 170 L180 184 M200 178 L202 192 M222 178 L222 192 M244 170 L242 184" stroke="{s30}" stroke-opacity=".4" stroke-width="2.2"/>
